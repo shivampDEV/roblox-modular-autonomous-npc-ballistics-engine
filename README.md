@@ -25,7 +25,6 @@ Strike Zero is a server-authoritative autonomous NPC behavior or rule-based comb
 ## Development History & Version Control
 Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ saved versions** before exporting the '.lua' codebase to GitHub for review
 
-![Roblox Studio Version History](docs/version_history.png)
 
 *ALL ADDITIONAL SUPPORTING SERVER, CLIENT, DATASTORE, AND ANIMATION SCRIPTS FOR STRIKE ZERO ARE INCLUDED BELOW IN ALPHABETICAL ORDER.*
 
