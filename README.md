@@ -1,6 +1,7 @@
 # Project Title: Strike Zero
 
 **Author:** Shivam Patel
+
 **Project Status:** Core engine, custom binary serialization, 3D ballistics, and multi-rig framework completed; content/map is still in progress.
 
 ## Architecture Overview
