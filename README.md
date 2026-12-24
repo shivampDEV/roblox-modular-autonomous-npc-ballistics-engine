@@ -10,17 +10,22 @@ Copyright (c) 2026 Shivam Patel. All Rights Reserved.
 Strike Zero is a server-authoritative autonomous NPC behavior or rule-based combat NPC-engine game that utilizes 3D projectile physics engine, bitpacked network replication, and custom tree behaviors engineered in Luau for Roblox. Ultimately the server-hierarchy infrastructure is aimed to eliminate severe network latency (>1,000 ms lag spikes) caused by Roblox’s default instance replication during multi-agent stress test. I replaced the standard replication with custom byte-level buffer serialization (which uses binary code) to structure large packets of data into smaller packets of raw bytes to be networked to the client for visual reconstruction, reducing state network ping to around ~25-26 ms.
 
 ## Module Index & Data Flow Overview
-•	Section 1 – ReplicatedStorage/FiresystemSpatialQueries.luau (~3203 Lines of Code) [Module]: [Directory](ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau)
 
-•	Section 2 – ReplicatedStorage/SerializationLibrary.luau [Module]:
+•	Section 1 – ServerScriptService/Firesystem_AI_Origin.luau (~3203 Lines of Code) [Server Script]: [Directory](ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau)
 
-•	Section 3 – ServerScriptService/Support.luau [Module]:
+•	Section 2 – ReplicatedStorage/SerializationLibrary.luau (~38 Lines of Code) [Module]: [Directory](ReplicatedStorage/SerializationLibrary.luau)
 
-•	Section 4 – ServerScriptService/Firesystem_AI_Origin.luau [Server Script]:
+•	Section 3 – ServerScriptService/Firesystem_AI_Origin/Support.luau [Module]: [Directory](ServerScriptService/Firesystem_AI_Origin/Support.luau)
 
-•	Section 5 – StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau [Local Script]:
+•	Section 4 – ReplicatedStorage/FiresystemSpatialQueries.luau [Module]: [Directory](ReplicatedStorage/FiresystemSpatialQueries.luau)
 
-•	Section 6 – ReplicatedStorage/FireSystemNPC_DB.luau [Module]:
+•	Section 5 – StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau [Local Script]: [Directory](StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau)
+
+•	Section 6 – ReplicatedStorage/FireSystemNPC_DB.luau [Module]: [Directory](ReplicatedStorage/FireSystemNPC_DB.luau)
+
+•	Section 7 – StartGui/FireSystemVisualClient/FireSystemVisualClient.luau [Local Script]: [Directory](StartGui/FireSystemVisualClient/FireSystemVisualClient.luau)
+
+•	Section 7 – StartGui/FireSystemVisualClient/Pool.luau [Module]: [Directory](StartGui/FireSystemVisualClient/Pool.luau)
 
 ## Development History & Version Control
 Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ saved versions** before exporting the '.lua' codebase to GitHub for review.
