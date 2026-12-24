@@ -35,6 +35,9 @@ Strike Zero is a server-authoritative autonomous NPC behavior or rule-based comb
 •	Section 8 – StarterGui/FireSystemVisualClient/Pool.luau (~62 Lines of Code) [Module]: [File Directory](StarterGui/FireSystemVisualClient/Pool.luau)
 
 
+•	Section 9 – ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau (~62 Lines of Code) [Module]: [File Directory](ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau)
+
+
 ## Development History & Version Control
 Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ saved versions** before exporting the '.luau' codebase to GitHub for review.
 
