@@ -26,7 +26,7 @@ Strike Zero is a server-authoritative autonomous NPC behavior or rule-based comb
 •	Section 5 – StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau (~694 Lines of Code) [Local Script]: [File Directory](StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau)
 
 
-•	Section 6 – ReplicatedStorage/FireSystemNPC_DB.luau (~38 Lines of Code) [Module]: [File Directory](ReplicatedStorage/FireSystemNPC_DB.luau)
+•	Section 6 – ReplicatedStorage/FireSystemNPC_DB.luau (~74 Lines of Code) [Module]: [File Directory](ReplicatedStorage/FireSystemNPC_DB.luau)
 
 
 •	Section 7 – StartGui/FireSystemVisualClient/FireSystemVisualClient.luau (~38 Lines of Code) [Local Script]: [File Directory](StartGui/FireSystemVisualClient/FireSystemVisualClient.luau)
