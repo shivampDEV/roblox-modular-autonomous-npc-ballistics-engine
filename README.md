@@ -35,7 +35,7 @@ Strike Zero is a server-authoritative autonomous NPC behavior or rule-based comb
 •	Section 8 – **Object Pooling System** - [StarterGui/FireSystemVisualClient/Pool.luau](StarterGui/FireSystemVisualClient/Pool.luau) (~62 LOC - Module)
 
 
-•	Section 9 – **Server Weapon Validation & Hit Detection** - [ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau](ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau) (~454 LOC - Server Script)
+•	Section 9 – **Server Weapon & Hit Validation** - [ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau](ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau) (~454 LOC - Server Script)
 
 
 ## Development History & Version Control
