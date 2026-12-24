@@ -11,7 +11,7 @@ Strike Zero is a server-authoritative autonomous NPC behavior or rule-based comb
 
 ## Module Index & Data Flow Overview
 
-•	Section 1 – **Autonomous NPC Core & State Engine** - ServerScriptService/Firesystem_AI_Origin.luau (~3203 LOC) [Server Script]: [File Directory](ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau)
+•	Section 1 – **Autonomous NPC Core & State Engine** - ServerScriptService/Firesystem_AI_Origin.luau (~3203 LOC * Server Script]: [File Directory](ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau)
 
 
 •	Section 2 – **Binary Buffer Serialization** - ReplicatedStorage/SerializationLibrary.luau (~38 LOC) [Module]: [File Directory](ReplicatedStorage/SerializationLibrary.luau)
