@@ -11,31 +11,31 @@ Strike Zero is a server-authoritative autonomous NPC behavior or rule-based comb
 
 ## Module Index & Data Flow Overview
 
-•	Section 1 – Autonomous NPC Core & State Engine - ServerScriptService/Firesystem_AI_Origin.luau (~3203 Lines of Code) [Server Script]: [File Directory](ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau)
+•	Section 1 – **Autonomous NPC Core & State Engine** - ServerScriptService/Firesystem_AI_Origin.luau (~3203 Lines of Code) [Server Script]: [File Directory](ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau)
 
 
-•	Section 2 – Binary Buffer Serialization - ReplicatedStorage/SerializationLibrary.luau (~38 Lines of Code) [Module]: [File Directory](ReplicatedStorage/SerializationLibrary.luau)
+•	Section 2 – **Binary Buffer Serialization** - ReplicatedStorage/SerializationLibrary.luau (~38 Lines of Code) [Module]: [File Directory](ReplicatedStorage/SerializationLibrary.luau)
 
 
-•	Section 3 – Autonomous NPC Combat & Pathfinding Helper - ServerScriptService/Firesystem_AI_Origin/Support.luau (~576 Lines of Code) [Module]: [File Directory](ServerScriptService/Firesystem_AI_Origin/Support.luau)
+•	Section 3 – **NPC Combat & Pathfinding Helper** - ServerScriptService/Firesystem_AI_Origin/Support.luau (~576 Lines of Code) [Module]: [File Directory](ServerScriptService/Firesystem_AI_Origin/Support.luau)
 
 
-•	Section 4 – Spatial Queries & Raycasting - ReplicatedStorage/FiresystemSpatialQueries.luau (~121 Lines of Code) [Module]: [File Directory](ReplicatedStorage/FiresystemSpatialQueries.luau)
+•	Section 4 – **Spatial Queries & Raycasting** - ReplicatedStorage/FiresystemSpatialQueries.luau (~121 Lines of Code) [Module]: [File Directory](ReplicatedStorage/FiresystemSpatialQueries.luau)
 
 
-•	Section 5 – Client NPC Reconstruction - StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau (~694 Lines of Code) [Local Script]: [File Directory](StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau)
+•	Section 5 – **Client NPC Reconstruction** - StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau (~694 Lines of Code) [Local Script]: [File Directory](StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau)
 
 
-•	Section 6 – NPC Configuration Database - ReplicatedStorage/FireSystemNPC_DB.luau (~74 Lines of Code) [Module]: [File Directory](ReplicatedStorage/FireSystemNPC_DB.luau)
+•	Section 6 – **NPC Configuration Database** - ReplicatedStorage/FireSystemNPC_DB.luau (~74 Lines of Code) [Module]: [File Directory](ReplicatedStorage/FireSystemNPC_DB.luau)
 
 
-•	Section 7 – Projectile Visuals & Ballistics Client - StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau (~1164 Lines of Code) [Local Script]: [File Directory](StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau)
+•	Section 7 – **Projectile Visuals & Ballistics Client** - StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau (~1164 Lines of Code) [Local Script]: [File Directory](StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau)
 
 
-•	Section 8 – Object Pooling System - StarterGui/FireSystemVisualClient/Pool.luau (~62 Lines of Code) [Module]: [File Directory](StarterGui/FireSystemVisualClient/Pool.luau)
+•	Section 8 – **Object Pooling System** - StarterGui/FireSystemVisualClient/Pool.luau (~62 Lines of Code) [Module]: [File Directory](StarterGui/FireSystemVisualClient/Pool.luau)
 
 
-•	Section 9 – Server Weapon Validation & Hit Detection - ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau (~454 Lines of Code) [Module]: [File Directory](ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau)
+•	Section 9 – **Server Weapon Validation & Hit Detection** - ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau (~454 Lines of Code) [Module]: [File Directory](ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau)
 
 
 ## Development History & Version Control
