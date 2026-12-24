@@ -43,6 +43,7 @@ Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ save
 
 **[View version history](Version_History/Version_History.md)** for more context.
 
+## Sections
 
 *ALL ADDITIONAL SUPPORTING SERVER, CLIENT, DATASTORE, AND ANIMATION SCRIPTS FOR STRIKE ZERO ARE INCLUDED BELOW IN ALPHABETICAL ORDER.*
 
