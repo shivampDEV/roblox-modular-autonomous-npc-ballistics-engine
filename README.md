@@ -29,10 +29,10 @@ Strike Zero is a server-authoritative autonomous NPC behavior or rule-based comb
 •	Section 6 – ReplicatedStorage/FireSystemNPC_DB.luau (~74 Lines of Code) [Module]: [File Directory](ReplicatedStorage/FireSystemNPC_DB.luau)
 
 
-•	Section 7 – StartGui/FireSystemVisualClient/FireSystemVisualClient.luau (~1164 Lines of Code) [Local Script]: [File Directory](StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau)
+•	Section 7 – StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau (~1164 Lines of Code) [Local Script]: [File Directory](StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau)
 
 
-•	Section 8 – StartGui/FireSystemVisualClient/Pool.luau (~38 Lines of Code) [Module]: [File Directory](StarterGui/FireSystemVisualClient/Pool.luau)
+•	Section 8 – StarterGui/FireSystemVisualClient/Pool.luau (~38 Lines of Code) [Module]: [File Directory](StarterGui/FireSystemVisualClient/Pool.luau)
 
 ## Development History & Version Control
 Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ saved versions** before exporting the '.lua' codebase to GitHub for review.
