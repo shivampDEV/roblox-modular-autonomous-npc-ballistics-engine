@@ -13,19 +13,26 @@ Strike Zero is a server-authoritative autonomous NPC behavior or rule-based comb
 
 •	Section 1 – ServerScriptService/Firesystem_AI_Origin.luau (~3203 Lines of Code) [Server Script]: [Directory](ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau)
 
+
 •	Section 2 – ReplicatedStorage/SerializationLibrary.luau (~38 Lines of Code) [Module]: [Directory](ReplicatedStorage/SerializationLibrary.luau)
+
 
 •	Section 3 – ServerScriptService/Firesystem_AI_Origin/Support.luau (~576 Lines of Code) [Module]: [Directory](ServerScriptService/Firesystem_AI_Origin/Support.luau)
 
-•	Section 4 – ReplicatedStorage/FiresystemSpatialQueries.luau (~38 Lines of Code) [Module]: [Directory](ReplicatedStorage/FiresystemSpatialQueries.luau)
+
+•	Section 4 – ReplicatedStorage/FiresystemSpatialQueries.luau (~121 Lines of Code) [Module]: [Directory](ReplicatedStorage/FiresystemSpatialQueries.luau)
+
 
 •	Section 5 – StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau (~38 Lines of Code) [Local Script]: [Directory](StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau)
 
+
 •	Section 6 – ReplicatedStorage/FireSystemNPC_DB.luau (~38 Lines of Code) [Module]: [Directory](ReplicatedStorage/FireSystemNPC_DB.luau)
+
 
 •	Section 7 – StartGui/FireSystemVisualClient/FireSystemVisualClient.luau (~38 Lines of Code) [Local Script]: [Directory](StartGui/FireSystemVisualClient/FireSystemVisualClient.luau)
 
-•	Section 7 – StartGui/FireSystemVisualClient/Pool.luau (~38 Lines of Code) [Module]: [Directory](StartGui/FireSystemVisualClient/Pool.luau)
+
+•	Section 8 – StartGui/FireSystemVisualClient/Pool.luau (~38 Lines of Code) [Module]: [Directory](StartGui/FireSystemVisualClient/Pool.luau)
 
 ## Development History & Version Control
 Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ saved versions** before exporting the '.lua' codebase to GitHub for review.
