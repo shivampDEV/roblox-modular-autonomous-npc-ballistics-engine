@@ -46,7 +46,10 @@ style GameRequests fill:#C83030;
 style ProcessReq fill:#C86464;
 style TreeBehavior fill:#C86464;
 style DB fill:#6464C8;
-style ProcessReq fill:#C86464;
+style bytePackaging2 fill:#6464C8;
+style bytePackaging fill:#6464C8;
+style ServerTick fill:#C86464;
+style Network fill:#C86400;
 ```
 
 ## Module Index & Data Flow Overview
