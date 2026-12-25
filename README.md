@@ -13,7 +13,7 @@ Strike Zero is a server-authoritative autonomous NPC behavior or rule-based comb
 flowchart TB
 
 subgraph Key["Legend"];
-  direction LR;
+  direction RL;
   Game["Game"];
   Server["Server"];
   ReplicatedStorage["Replicated Storage"];
