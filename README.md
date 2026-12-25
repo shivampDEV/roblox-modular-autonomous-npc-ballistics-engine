@@ -18,7 +18,7 @@ subgraph TreeBehavior ["Autonomous NPC Behavior Tree"];
   direction LR;
   behavior["Tree behavior initiated by server engine, simulating movement & combat"] --> 
   tracking["Behavior tracks player movement, line-of-sight, & obstacles"] --> 
-  computes["Behavior computes movement & projectiles"]
+  computes["Behavior computes movement & projectiles"] <---> spatialQueries["(Section 4) Spatial queries module simulates projectile-like raycasting & space calculations"]
 end;
 subgraph client ["Client Device"];
   direction TB;
