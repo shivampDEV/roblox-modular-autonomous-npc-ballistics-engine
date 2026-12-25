@@ -49,6 +49,8 @@ subgraph visuals ["(Section 7) Client Visual Effects Rendering"];
 end;
 subgraph visual_movement ["(Section 5) NPC Configuration & Reconstruction"];
   direction TB;
+  bytePackaging2["(Section 2)\nA module unpacks given data and returns processed useable data"] <---> unpackData;
+  bytePackaging2~~~~unpackData;
   check{"Does NPC exist on client?\n(Section 6: Check client database)"}
   check -->|"Yes (True)"| unpackData["Unpack serialized byte data"] --> updPos["Update movement & animations initiated by processed data"];
   check -->|"No (False)"| updatePositional["Render NPC model from data type provided"] --> initClientNPC["Store NPC in a client database to be updated next server tick"];
@@ -59,8 +61,7 @@ subgraph player_weapon ["Client Weapon Configuration"];
   vsClient["(Section 7) Client visual render engine detects tool/combat usage"] <--> Server_W["(Section 9) Processes & verifies projectile hit detection"] --> networked["Projectile data networked to be visually replicated"];
 end;
 player_weapon --> visual_movement;
-bytePackaging2["(Section 2)\nA module unpacks given data and returns processed useable data"] <---> unpackData;
-bytePackaging2~~~~unpackData;
+
 
 style GameRequests fill:#C83030;
 style ProcessReq fill:#C86464;
