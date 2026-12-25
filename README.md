@@ -52,7 +52,7 @@ end;
 subgraph player_weapon ["Client Weapon Configuration"];
   vsClient["(Section 7) Client visual render engine detects tool/combat usage"] <--> Server_W["(Section 9) Processes & verifies projectile hit detection"] --> networked["Projectile data networked to be visually replicated"];
 end;
-visual_movement <-- player_weapon
+visual_movement <-- player_weapon;
 bytePackaging2["(Section 2)\n A module unpacks given data and returns processed useable data"] <---> unpackData;
 
 
