@@ -8,10 +8,8 @@ Copyright (c) 2026 Shivam Patel. All Rights Reserved.
 
 ## Architecture Overview
 Strike Zero is a server-authoritative autonomous NPC behavior or rule-based combat NPC-engine game that utilizes 3D projectile physics engine, bitpacked network replication, and custom tree behaviors engineered in Luau for Roblox. Ultimately the server-hierarchy infrastructure is aimed to eliminate severe network latency (>1,000 ms lag spikes) caused by Roblox’s default instance replication during multi-agent stress test. I replaced the standard replication with custom byte-level buffer serialization (which uses binary code) to structure large packets of data into smaller packets of raw bytes to be networked to the client for visual reconstruction, reducing state network ping to around ~25-26 ms.
-
 ```mermaid
-flowchart TB
-
+flowchart LR;
 subgraph Key["Legend"];
   Game["Game"];
   Server["Server"];
@@ -19,6 +17,16 @@ subgraph Key["Legend"];
   Client["Client"];
   Network1["Network"];
 end;
+style Game fill:#C83030;
+style Server fill:#C86464;
+style ReplicatedStorage fill:#6464C8;
+style Client fill:#326432;
+style Network1 fill:#C86400;
+```
+```mermaid
+flowchart TB
+
+
 
 GameRequests[Game requests an Autonomous NPC] --> ProcessReq["(Section 1)\n Server engine renders a low-poly NPC model based on type & settings"] --> TreeBehavior;
 ProcessReq --> DB["(Section 6) Update database with NPC configuration settings & share with clients"] <--> visual_movement;
@@ -72,12 +80,6 @@ style visual_movement fill:#326432;
 style networked fill:#C86400;
 style vsClient fill:#326432;
 style Server_W fill:#C86464;
-
-style Game fill:#C83030;
-style Server fill:#C86464;
-style ReplicatedStorage fill:#6464C8;
-style Client fill:#326432;
-style Network1 fill:#C86400;
 ```
 
 ## Module Index & Data Flow Overview
