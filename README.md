@@ -58,7 +58,7 @@ end;
 
 subgraph player_weapon ["Client Weapon Configuration"];
   direction TB;
-  Server_W --> computes1["(Section 3) Behavior computes movement & projectiles"] --> spatialQueries1["(Section 4) Spatial queries module simulates projectile-like raycasting & space calculations"] --> Server_W;
+  computes1["(Section 3) Behavior computes movement & projectiles"] <--> spatialQueries1["(Section 4) Spatial queries module simulates projectile-like raycasting & space calculations"] <--> Server_W;
   vsClient["(Section 7) Client visual render engine detects tool/combat usage"] <--> Server_W["(Section 9) Processes & verifies projectile hit detection"] --> networked["Projectile data networked to be visually replicated"];
 end;
 player_weapon --> visual_movement;
