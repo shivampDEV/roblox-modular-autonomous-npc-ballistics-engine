@@ -5,9 +5,15 @@
 Copyright (c) 2026 Shivam Patel. All Rights Reserved.
 
 **Project Status:** Core engine, custom binary serialization, 3D ballistics, and multi-rig framework completed; content/map is still in progress.
+## Project Metrics
 
+Total Lines of Code (LOC): 
+
+Reduced >1000ms networking spikes to a network ping of around ~25-40ms.
+
+Reduced memory leaks and usage to an average of 1200 MB (Megabytes).
 ## Architecture Overview
-Strike Zero is a server-authoritative autonomous NPC behavior or rule-based combat NPC-engine game that utilizes 3D projectile physics engine, bitpacked network replication, and custom tree behaviors engineered in Luau for Roblox. Ultimately the server-hierarchy infrastructure is aimed to eliminate severe network latency (>1,000 ms lag spikes) caused by Roblox’s default instance replication during multi-agent stress test. I replaced the standard replication with custom byte-level buffer serialization (which uses binary code) to structure large packets of data into smaller packets of raw bytes to be networked to the client for visual reconstruction, reducing state network ping to around ~25-26 ms.
+Strike Zero is a server-authoritative autonomous NPC behavior or rule-based combat NPC-engine game that utilizes 3D projectile physics engine, bitpacked network replication, and custom tree behaviors engineered in Luau for Roblox. Ultimately the server-hierarchy infrastructure is aimed to eliminate severe network latency (>1,000 ms lag spikes) caused by Roblox’s default instance replication during multi-agent stress test. I replaced the standard replication with custom byte-level buffer serialization (which uses binary code) to structure large packets of data into smaller packets of raw bytes to be networked to the client for visual reconstruction, reducing state network ping to around ~25-40 ms.
 ```mermaid
 flowchart LR;
 subgraph Legend["Legend"];
