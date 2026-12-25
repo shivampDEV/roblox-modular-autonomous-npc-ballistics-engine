@@ -36,7 +36,7 @@ end;
 subgraph visual_movement ["(Section 5) NPC Configuration & Reconstruction"];
   direction TB;
   check{"Does NPC exist on client?\n(Section 6: Check client database)"}
-  check -->|"Yes (True)"| unpackData["Unpack serialized byte data"];
+  check -->|"Yes (True)"| unpackData["Unpack serialized byte data"] --> updPos["Update movement & animations initiated by processed data"];
   check -->|"No (False)"| updatePositional["Render NPC model from data type provided"] --> initClientNPC["Store NPC in a client database to be updated next server tick"];
 end;
 bytePackaging2["(Section 2)\n A module unpacks given data and returns processed useable data"] <---> unpackData;
