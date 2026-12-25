@@ -19,11 +19,15 @@ subgraph TreeBehavior ["Autonomous NPC Behavior Tree"];
   tracking["Behavior tracks player movement, line-of-sight, & obstacles"] --> 
   computes["Behavior computes movement & projectiles"]
 end;
-subgraph client ["Client"];
+subgraph client ["Client Device"];
   direction TB;
   clientProcessing["Client receives data & processes"]
 end;
-
+subgraph visuals ["(S7) Client Visual Effects Render"];
+  direction LR;
+  clientVFX["Processes sent visual data to render server simulated calculation & initiates a visual effect behavior tree"] -->
+  VFX_Behavior_Tree["Certain visual behaviors initiated & renders projectiles with unique effects"]
+end;
 ```
 
 ## Module Index & Data Flow Overview
