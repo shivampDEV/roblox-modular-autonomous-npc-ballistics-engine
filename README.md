@@ -25,6 +25,7 @@ subgraph client ["Client Device"];
   clientProcessing["Client receives data & processes"]
 end;
 client --> visuals;
+client --> visual_movement;
 subgraph visuals ["(Section 7) Client Visual Effects Rendering"];
   direction LR;
   clientVFX["Processes sent visual data to render server simulated calculation & initiates a visual effect behavior tree"] -->
