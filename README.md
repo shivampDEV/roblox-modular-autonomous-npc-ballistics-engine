@@ -50,7 +50,9 @@ style bytePackaging2 fill:#6464C8;
 style bytePackaging fill:#6464C8;
 style ServerTick fill:#C86464;
 style Network fill:#C86400;
-style Client fill:#C86400;
+style client fill:#C86400;
+style visual fill:#326432;
+style visual_movement fill:#326432;
 ```
 
 ## Module Index & Data Flow Overview
