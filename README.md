@@ -42,7 +42,7 @@ end;
 bytePackaging2["(Section 2)\n A module unpacks given data and returns processed useable data"] <---> unpackData;
 
 
-style GameRequests fill:rgb(255,100,100);
+style GameRequests fill:rgb(255 100 100);
 ```
 
 ## Module Index & Data Flow Overview
