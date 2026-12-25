@@ -57,6 +57,10 @@ style Network fill:#C86400;
 style client fill:#C86400;
 style visuals fill:#326432;
 style visual_movement fill:#326432;
+style Game fill:#C83030;
+style Server fill:#C86464;
+style ReplicatedStorage fill:#6464C8;
+style Client fill:#326432;
 ```
 
 ## Module Index & Data Flow Overview
