@@ -17,7 +17,7 @@ subgraph TreeBehavior ["Autonomous NPC Behavior Tree"];
   behavior["Tree behavior initiated by server engine, simulating movement & combat"] --> tracking["Behavior tracks player movement, line-of-sight, & obstacles"] --> computes["Behavior computes path & projectile velocity with angle"]
 end;
 
-ProcessReq --> ServerTick[Server tick starts and requests packaged data];
+ProcessReq ----> ServerTick[Server tick starts and requests packaged data];
 ```
 
 ## Module Index & Data Flow Overview
