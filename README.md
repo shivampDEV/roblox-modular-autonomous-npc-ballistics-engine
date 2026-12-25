@@ -11,8 +11,7 @@ Strike Zero is a server-authoritative autonomous NPC behavior or rule-based comb
 
 ```mermaid
 flowchart LR
-GameRequests[Game requests an Autonomous NPC] --> ProcessReq[Server engine renders a low-poly NPC model based on type and settings]
-ProcessReq --> StateEngine[Requested NPC initiates its corresponding tree behavior, simulating movement and combat] --> BinaryMod[Binary module packages and serializes positional data into raw bytes] --> ServerTick[Server initiated tick sends an updated package each tick to the client]
+GameRequests[Game requests an Autonomous NPC] --> ProcessReq[Server engine renders a low-poly NPC model based on type and settings] --> TreeBehavior[Tree behavior initiated by server engine, simulating movement & combat]
 ```
 
 ## Module Index & Data Flow Overview
