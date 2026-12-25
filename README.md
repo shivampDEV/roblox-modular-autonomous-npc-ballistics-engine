@@ -17,6 +17,7 @@ subgraph Key["Legend"];
   Server["Server"];
   ReplicatedStorage["Replicated Storage"];
   Client["Client"];
+  Network1["Network"];
 end;
 
 GameRequests[Game requests an Autonomous NPC] --> ProcessReq["(Section 1)\n Server engine renders a low-poly NPC model based on type & settings"] --> TreeBehavior;
@@ -65,6 +66,7 @@ style Game fill:#C83030;
 style Server fill:#C86464;
 style ReplicatedStorage fill:#6464C8;
 style Client fill:#326432;
+style Network1 fill:#C86400;
 ```
 
 ## Module Index & Data Flow Overview
