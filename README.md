@@ -23,7 +23,7 @@ subgraph client ["Client Device"];
   direction TB;
   clientProcessing["Client receives data & processes"]
 end;
-subgraph visuals ["(S7) Client Visual Effects Render"];
+subgraph visuals ["(Section 7)\n Client Visual Effects Render"];
   direction LR;
   clientVFX["Processes sent visual data to render server simulated calculation & initiates a visual effect behavior tree"] -->
   VFX_Behavior_Tree["Certain visual behaviors initiated & renders projectiles with unique effects"]
