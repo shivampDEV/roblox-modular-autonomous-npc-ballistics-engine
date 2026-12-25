@@ -29,7 +29,7 @@ client --> visual_movement;
 subgraph visuals ["(Section 7) Client Visual Effects Rendering"];
   direction LR;
   clientVFX["Processes sent visual data to render server simulated calculation & initiates a visual effect behavior tree"] -->
-  VFX_Behavior_Tree["Certain visual behaviors initiated & renders projectiles with unique effects"]
+  VFX_Behavior_Tree["Certain visual behaviors initiated & rendered like projectiles/abilities with unique effects"]
 end;
 subgraph visual_movement ["(Section 6) NPC Configuration"];
   direction TB;
