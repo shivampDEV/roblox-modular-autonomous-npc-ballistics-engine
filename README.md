@@ -12,7 +12,7 @@ Strike Zero is a server-authoritative autonomous NPC behavior or rule-based comb
 ```mermaid
 flowchart TB
 GameRequests[Game requests an Autonomous NPC] --> ProcessReq["Server engine renders a low-poly NPC model based on type & settings"] --> TreeBehavior;
-subgraph TreeBehavior ["Behavior"];
+subgraph TreeBehavior ["Autonomous NPC Behavior Tree"];
   direction LR;
   behavior["Tree behavior initiated by server engine, simulating movement & combat"];
 end;
