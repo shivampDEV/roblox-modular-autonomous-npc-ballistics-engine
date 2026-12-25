@@ -50,6 +50,7 @@ subgraph visual_movement ["(Section 5) NPC Configuration & Reconstruction"];
 end;
 
 subgraph player_weapon ["Client Weapon Configuration"];
+  direction TB;
   vsClient["(Section 7) Client visual render engine detects tool/combat usage"] <--> Server_W["(Section 9) Processes & verifies projectile hit detection"] --> networked["Projectile data networked to be visually replicated"];
 end;
 visual_movement <-- player_weapon;
