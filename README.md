@@ -70,7 +70,8 @@ style client fill:#C86400;
 style visuals fill:#326432;
 style visual_movement fill:#326432;
 style networked fill:#C86400;
-
+style vsClient fill:#326432;
+style Server_W fill:#C86464;
 
 style Game fill:#C83030;
 style Server fill:#C86464;
