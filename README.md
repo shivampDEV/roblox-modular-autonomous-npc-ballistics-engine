@@ -42,7 +42,7 @@ end;
 bytePackaging2["(Section 2)\n A module unpacks given data and returns processed useable data"] <---> unpackData;
 
 
-style GameRequests fill:#C86060;
+style GameRequests fill:#C83030;
 style ProcessReq fill:#C86464;
 ```
 
