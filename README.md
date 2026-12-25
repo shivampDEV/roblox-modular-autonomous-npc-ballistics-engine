@@ -37,7 +37,7 @@ subgraph visual_movement ["(Section 6) NPC Configuration"];
   check -->|"Yes (True)"| unpackData["Unpack serialized byte data"];
   check -->|"No (False)"| updatePositional["Render NPC model from data type provided"] --> initClientNPC["Store NPC in a client database to be updated next server tick"];
 end;
-bytePackaging2["(Section 2)\n A module packs requested positional data"] <---> unpackData;
+bytePackaging2["(Section 2)\n A module unpacks given data and returns processed useable data"] <---> unpackData;
 ```
 
 ## Module Index & Data Flow Overview
