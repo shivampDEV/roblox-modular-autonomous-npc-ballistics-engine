@@ -45,7 +45,7 @@ client --> visual_movement;
 subgraph visuals ["(Section 7) Client Visual Effects Rendering"];
   direction LR;
   clientVFX["Processes sent visual data to render server simulated calculation & initiates a visual effect behavior tree"] -->
-  VFX_Behavior_Tree["Certain visual behaviors initiated & rendered like projectiles/abilities with unique effects"] --> PoolingSystem["(Section 8) An object pool finds, stores, & reuses visual effects when needed, ensuring there are no memory leaks or cache bloat/"]
+  VFX_Behavior_Tree["Certain visual behaviors initiated & rendered like projectiles/abilities with unique effects"] --> PoolingSystem["(Section 8) An object pool finds, stores, & reuses visual effects when needed, ensuring there are no memory leaks or cache bloat"]
 end;
 subgraph visual_movement ["(Section 5) NPC Configuration & Reconstruction"];
   direction TB;
