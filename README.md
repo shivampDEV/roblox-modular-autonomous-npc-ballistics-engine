@@ -20,7 +20,7 @@ subgraph TreeBehavior ["Autonomous NPC Behavior Tree"];
   tracking["Behavior tracks player movement, line-of-sight, & obstacles"] --> 
   computes["Behavior computes movement & projectiles"] --> spatialQueries["(Section 4) Spatial queries module simulates projectile-like raycasting & space calculations"] --> simulation["Movement & ballistic physics is simulated on client"] --> physics_data["Calculated data is networked to the client"]
 end;
-physics_data --> Network;
+physics_data --> ServerTick;
 subgraph client ["Client Device"];
   direction TB;
   clientProcessing["Client receives data & processes"]
