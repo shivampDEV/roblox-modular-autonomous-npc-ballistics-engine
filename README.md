@@ -13,13 +13,13 @@ Strike Zero is a server-authoritative autonomous NPC behavior or rule-based comb
 flowchart TB
 
 subgraph Key["Legend"];
-  direction TB;
+  direction LR;
   Game["Game"];
   Server["Server"];
   ReplicatedStorage["Replicated Storage"];
   Client["Client"];
 end;
-key ~~~~ TreeBehavior;
+
 GameRequests[Game requests an Autonomous NPC] --> ProcessReq["(Section 1)\n Server engine renders a low-poly NPC model based on type & settings"] --> TreeBehavior;
 ProcessReq --> DB["(Section 6) Update database with NPC configuration settings & share with clients"] <--> visual_movement;
 ProcessReq ---> ServerTick["(Section 1) Server tick starts & requests packaged data"] --> Network["(Section 1) Send raw processed data to client"]--> client;
