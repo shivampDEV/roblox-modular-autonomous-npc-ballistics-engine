@@ -30,6 +30,12 @@ subgraph visuals ["(Section 7) Client Visual Effects Rendering"];
   clientVFX["Processes sent visual data to render server simulated calculation & initiates a visual effect behavior tree"] -->
   VFX_Behavior_Tree["Certain visual behaviors initiated & renders projectiles with unique effects"]
 end;
+subgraphs visual_movement ["(Section 6)"];
+direction TB;
+check{"Does NPC exist on client?"}
+check -->|Yes (True)| unpackData["Unpack serialized byte data"];
+check -->|No (False)|;
+unpackData <---> bytePackaging;
 ```
 
 ## Module Index & Data Flow Overview
