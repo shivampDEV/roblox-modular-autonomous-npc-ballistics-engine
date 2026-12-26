@@ -128,7 +128,7 @@ Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ save
 
 **[View version history](Version_History/Version_History.md)** for more context.
 
-## Roblox Client-Server Execution Model (Quick Overview/Reference)
+## [!NOTE] Roblox Client-Server Execution Model (Quick Overview/Reference)
 
 * **Server Scripts ('ServerScriptService'):** Authoritative backend processes running exclusively on Roblox servers. Clients are not able to read or modify this source code, making it the trusted security layer for autonomous NPC simulation, physics verification, and data processing.
 * **Local / Client Scripts ('StarterPlayerScripts' / 'StarterGui'):** Frontend processes that runs locally on each player's own device. Its responsible for real-time input handling, client-side NPC replication & interpolation, and rendering high-frequency projectile visuals at 60 or more FPS (Frames Per Second).
