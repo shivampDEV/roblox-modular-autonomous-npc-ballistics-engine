@@ -139,6 +139,7 @@ style Server_W fill:#C86464;
 **File:** [ServerScriptService/Firesystem_AI_Origin.luau](ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau) (~3203 LOC - Server Script)
 **Role:**
 
+<br>
 ### Section 2 – **Binary Buffer Serialization**
 **File:** [ReplicatedStorage/SerializationLibrary.luau](ReplicatedStorage/SerializationLibrary.luau) (~38 LOC - Module)
 **Role:**
