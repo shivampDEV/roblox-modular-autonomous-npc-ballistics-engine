@@ -144,7 +144,7 @@ style Server_W fill:#C86464;
 
 **Structure/In-Depth-Analysis:**
 
-The "FireSystem" engine first processes requests made by the [GameHandler](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/8019c0fbbf9c4a04d5b8061ae62d6f11772d0702/ServerScriptService/GameHandler/GameHandler.luau#L222-L225).
+The "FireSystem" engine first processes requests made by the [GameHandler](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/8019c0fbbf9c4a04d5b8061ae62d6f11772d0702/ServerScriptService/GameHandler/GameHandler.luau#L222-L225). After the engine receives and processes the request it then [initiates](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/fdc17efa6ad232d6bae50fc73bac7c5360af7746/ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau#L862-L949) an autonomous NPC with an assigned behavior from the request sent. The behavior is then sent into the [behavior tree](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/fdc17efa6ad232d6bae50fc73bac7c5360af7746/ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau#L942-L946) which has unique functions assigned to different behaviors such as ["SpiderMech"](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/fdc17efa6ad232d6bae50fc73bac7c5360af7746/ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau#L2199-L2421).
 
 
 <br>
