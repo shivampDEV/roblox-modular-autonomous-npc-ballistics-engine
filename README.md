@@ -7,7 +7,7 @@ Copyright (c) 2026 Shivam Patel. All Rights Reserved.
 **Project Status:** Core engine, custom binary serialization, 3D ballistics, and multi-rig framework completed; content/map is still in progress.
 ## Project Metrics
 
-Total Lines of Code In Use (LOC): ~12,434
+**Total Lines of Code In Use (LOC)**: ~12,434
 
 **Optimization**: Reduced >1000ms networking spikes to a network ping of around ~25-40ms.
 
