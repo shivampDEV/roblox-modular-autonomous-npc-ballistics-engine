@@ -140,6 +140,7 @@ style Server_W fill:#C86464;
 **Role:**
 
 <br>
+
 ### Section 2 – **Binary Buffer Serialization**
 **File:** [ReplicatedStorage/SerializationLibrary.luau](ReplicatedStorage/SerializationLibrary.luau) (~38 LOC - Module)
 **Role:**
