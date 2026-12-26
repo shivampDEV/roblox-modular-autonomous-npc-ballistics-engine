@@ -134,23 +134,50 @@ style Server_W fill:#C86464;
 >* **Shared/Replicated Container ('ReplicatedStorage'):** A synchronized directory accessible by both the server and client which houses shared modules, configuration settings/tables, and "RemoteEvents" (Networked RPC-Remote-Procedure-Call channels).
 
 ## Sections
+
 ### Section 1 – **Autonomous NPC Core & State Engine**
+**File:** [ServerScriptService/Firesystem_AI_Origin.luau](ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau) (~3203 LOC - Server Script)
+**Role:**
 
 ### Section 2 – **Binary Buffer Serialization**
+**File:** [ReplicatedStorage/SerializationLibrary.luau](ReplicatedStorage/SerializationLibrary.luau) (~38 LOC - Module)
+**Role:**
+
 
 ### Section 3 – **NPC Combat & Pathfinding Helper**
+**File:** [ServerScriptService/Firesystem_AI_Origin/Support.luau](ServerScriptService/Firesystem_AI_Origin/Support.luau) (~576 LOC - Module)
+**Role:**
+
 
 ### Section 4 – **Spatial Queries & Raycasting**
+**File:** [ReplicatedStorage/FiresystemSpatialQueries.luau](ReplicatedStorage/FiresystemSpatialQueries.luau) (~121 LOC - Module)
+**Role:**
+
 
 ### Section 5 – **Client NPC Reconstruction**
+**File:** [StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau](StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau) (~694 LOC - Local Script)
+**Role:**
+
 
 ### Section 6 – **NPC Configuration Database**
+**File:** [ReplicatedStorage/FireSystemNPC_DB.luau](ReplicatedStorage/FireSystemNPC_DB.luau) (~74 LOC - Module)
+**Role:**
+
 
 ### Section 7 – **Projectile Visuals & Ballistics Client**
+**File:** [StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau](StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau) (~1164 LOC - Local Script)
+**Role:**
+
 
 ### Section 8 – **Object Pooling System**
+**File:** [StarterGui/FireSystemVisualClient/Pool.luau](StarterGui/FireSystemVisualClient/Pool.luau) (~62 LOC - Module)
+**Role:**
+
 
 ### Section 9 – **Server Weapon & Hit Validation**
+**File:** [ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau](ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau) (~454 LOC - Server Script)
+**Role:**
+
 
 
 >[!IMPORTANT]
