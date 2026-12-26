@@ -123,10 +123,7 @@ style Server_W fill:#C86464;
 •	Section 9 – **Server Weapon & Hit Validation** - [ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau](ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau) (~454 LOC - Server Script)
 
 
-## Development History & Version Control
-Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ saved versions** before exporting the '.luau' codebase to GitHub for review.
 
-**[View version history](Version_History/Version_History.md)** for more context.
 > [!NOTE]
 > ## Roblox Client-Server Execution Model (Quick Overview/Reference)
 
@@ -139,7 +136,11 @@ Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ save
 
 
 
+>[!IMPORTANT]
+>## Development History & Version Control
+>Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ saved versions** before exporting the '.luau' codebase to GitHub for review.
 
+>**[View version history](Version_History/Version_History.md)** for more context.
 
 *ALL ADDITIONAL SUPPORTING SERVER, CLIENT, DATASTORE, AND ANIMATION SCRIPTS FOR STRIKE ZERO ARE INCLUDED [HERE](Version_History/Hierarchy_Overview.md) IN ALPHABETICAL ORDER.*
 
