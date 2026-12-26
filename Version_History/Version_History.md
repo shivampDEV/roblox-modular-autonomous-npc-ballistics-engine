@@ -3,7 +3,7 @@
 
 **[Back to README](/README.md)**
 
-## Links to folders by month:
+## View version history by month:
 **[December 2026](December%202026)**
 
 **[November 2026](November%202026)**
