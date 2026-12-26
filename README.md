@@ -145,40 +145,56 @@ style Server_W fill:#C86464;
 **File:** [ReplicatedStorage/SerializationLibrary.luau](ReplicatedStorage/SerializationLibrary.luau) (~38 LOC - Module)
 **Role:**
 
+<br>
+
 
 ### Section 3 – **NPC Combat & Pathfinding Helper**
 **File:** [ServerScriptService/Firesystem_AI_Origin/Support.luau](ServerScriptService/Firesystem_AI_Origin/Support.luau) (~576 LOC - Module)
 **Role:**
+
+<br>
 
 
 ### Section 4 – **Spatial Queries & Raycasting**
 **File:** [ReplicatedStorage/FiresystemSpatialQueries.luau](ReplicatedStorage/FiresystemSpatialQueries.luau) (~121 LOC - Module)
 **Role:**
 
+<br>
+
 
 ### Section 5 – **Client NPC Reconstruction**
 **File:** [StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau](StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau) (~694 LOC - Local Script)
 **Role:**
+
+<br>
 
 
 ### Section 6 – **NPC Configuration Database**
 **File:** [ReplicatedStorage/FireSystemNPC_DB.luau](ReplicatedStorage/FireSystemNPC_DB.luau) (~74 LOC - Module)
 **Role:**
 
+<br>
+
 
 ### Section 7 – **Projectile Visuals & Ballistics Client**
 **File:** [StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau](StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau) (~1164 LOC - Local Script)
 **Role:**
+
+<br>
 
 
 ### Section 8 – **Object Pooling System**
 **File:** [StarterGui/FireSystemVisualClient/Pool.luau](StarterGui/FireSystemVisualClient/Pool.luau) (~62 LOC - Module)
 **Role:**
 
+<br>
+
 
 ### Section 9 – **Server Weapon & Hit Validation**
 **File:** [ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau](ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau) (~454 LOC - Server Script)
 **Role:**
+
+<br>
 
 
 
@@ -187,6 +203,8 @@ style Server_W fill:#C86464;
 >Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ saved versions** before exporting the '.luau' codebase to GitHub for review.
 
 >**[View version history](Version_History/Version_History.md)** for more context.
+
+<br>
 
 >*ALL ADDITIONAL SUPPORTING SERVER, CLIENT, DATASTORE, AND ANIMATION SCRIPTS FOR STRIKE ZERO ARE INCLUDED [HERE](Version_History/Hierarchy_Overview.md) IN ALPHABETICAL ORDER.*
 
