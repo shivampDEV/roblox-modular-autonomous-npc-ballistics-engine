@@ -134,7 +134,7 @@ style Server_W fill:#C86464;
 >* **Shared/Replicated Container ('ReplicatedStorage'):** A synchronized directory accessible by both the server and client which houses shared modules, configuration settings/tables, and "RemoteEvents" (Networked RPC-Remote-Procedure-Call channels).
 
 ## Sections
-# Section 1
+### Section 1
 
 
 >[!IMPORTANT]
