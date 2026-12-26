@@ -142,6 +142,9 @@ style Server_W fill:#C86464;
 
 <br>
 
+**Structure/In-Depth-Analysis:**
+
+The "FireSystem" engine processes requests made by the [GameHandler]()
 
 
 <br>
