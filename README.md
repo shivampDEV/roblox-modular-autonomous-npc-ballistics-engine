@@ -97,31 +97,31 @@ style Server_W fill:#C86464;
 
 ## Module Index & Data Flow Overview
 
-•	Section 1 – **Autonomous NPC Core & State Engine** - [ServerScriptService/Firesystem_AI_Origin.luau](ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau) (~3203 LOC - Server Script)
+* Section 1 – **Autonomous NPC Core & State Engine** - [ServerScriptService/Firesystem_AI_Origin.luau](ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau) (~3203 LOC - Server Script)
 
 
-•	Section 2 – **Binary Buffer Serialization** - [ReplicatedStorage/SerializationLibrary.luau](ReplicatedStorage/SerializationLibrary.luau) (~38 LOC - Module)
+* Section 2 – **Binary Buffer Serialization** - [ReplicatedStorage/SerializationLibrary.luau](ReplicatedStorage/SerializationLibrary.luau) (~38 LOC - Module)
 
 
-•	Section 3 – **NPC Combat & Pathfinding Helper** - [ServerScriptService/Firesystem_AI_Origin/Support.luau](ServerScriptService/Firesystem_AI_Origin/Support.luau) (~576 LOC - Module)
+* Section 3 – **NPC Combat & Pathfinding Helper** - [ServerScriptService/Firesystem_AI_Origin/Support.luau](ServerScriptService/Firesystem_AI_Origin/Support.luau) (~576 LOC - Module)
 
 
-•	Section 4 – **Spatial Queries & Raycasting** - [ReplicatedStorage/FiresystemSpatialQueries.luau](ReplicatedStorage/FiresystemSpatialQueries.luau) (~121 LOC - Module)
+* Section 4 – **Spatial Queries & Raycasting** - [ReplicatedStorage/FiresystemSpatialQueries.luau](ReplicatedStorage/FiresystemSpatialQueries.luau) (~121 LOC - Module)
 
 
-•	Section 5 – **Client NPC Reconstruction** - [StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau](StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau) (~694 LOC - Local Script)
+* Section 5 – **Client NPC Reconstruction** - [StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau](StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau) (~694 LOC - Local Script)
 
 
-•	Section 6 – **NPC Configuration Database** - [ReplicatedStorage/FireSystemNPC_DB.luau](ReplicatedStorage/FireSystemNPC_DB.luau) (~74 LOC - Module)
+* Section 6 – **NPC Configuration Database** - [ReplicatedStorage/FireSystemNPC_DB.luau](ReplicatedStorage/FireSystemNPC_DB.luau) (~74 LOC - Module)
 
 
-•	Section 7 – **Projectile Visuals & Ballistics Client** - [StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau](StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau) (~1164 LOC - Local Script)
+* Section 7 – **Projectile Visuals & Ballistics Client** - [StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau](StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau) (~1164 LOC - Local Script)
 
 
-•	Section 8 – **Object Pooling System** - [StarterGui/FireSystemVisualClient/Pool.luau](StarterGui/FireSystemVisualClient/Pool.luau) (~62 LOC - Module)
+* Section 8 – **Object Pooling System** - [StarterGui/FireSystemVisualClient/Pool.luau](StarterGui/FireSystemVisualClient/Pool.luau) (~62 LOC - Module)
 
 
-•	Section 9 – **Server Weapon & Hit Validation** - [ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau](ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau) (~454 LOC - Server Script)
+* Section 9 – **Server Weapon & Hit Validation** - [ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau](ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau) (~454 LOC - Server Script)
 
 
 
