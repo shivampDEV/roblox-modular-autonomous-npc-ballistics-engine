@@ -14,9 +14,9 @@ Total Lines of Code In Use (LOC): ~12,434
 **Optimization**: Reduced memory leaks and usage to an average of 1200 MB (Megabytes).
 
 **Optimization**: Improved NPC simulation and networking bandwidth allowing for 200+ autonomous agents to be active at once. (Number may vary a little based on network quality & server location)
->>[!NOTE]
->>**Important Notice**: Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ saved versions** before exporting the '.luau' codebase to GitHub for review.
->>**[View version history](Version_History/Version_History.md)** for more context.
+>[!NOTE]
+>**Important Notice**: Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ saved versions** before exporting the '.luau' codebase to GitHub for review.
+>**[View version history](Version_History/Version_History.md)** for more context.
 
 >[!IMPORTANT]
 >## Architecture Overview
