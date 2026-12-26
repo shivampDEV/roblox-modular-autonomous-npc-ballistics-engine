@@ -137,65 +137,103 @@ style Server_W fill:#C86464;
 
 ### Section 1 – **Autonomous NPC Core & State Engine**
 **File:** [ServerScriptService/Firesystem_AI_Origin.luau](ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau) (~3203 LOC - Server Script)
-**Role:**
+
+**Role:** Acts as the central server-authoritative brain for all the autonomous NPCs, managing lifecycle spawning, behavior tree calculations, target tracking and computations, and tick-based network dispatch.
+
+<br>
+
+
 
 <br>
 
 ### Section 2 – **Binary Buffer Serialization**
 **File:** [ReplicatedStorage/SerializationLibrary.luau](ReplicatedStorage/SerializationLibrary.luau) (~38 LOC - Module)
-**Role:**
+
+**Role:** Compresses NPC state tables into compact binary buffers for network transmission and reconstructs them on the client.
 
 <br>
 
+
+
+<br>
 
 ### Section 3 – **NPC Combat & Pathfinding Helper**
 **File:** [ServerScriptService/Firesystem_AI_Origin/Support.luau](ServerScriptService/Firesystem_AI_Origin/Support.luau) (~576 LOC - Module)
-**Role:**
+
+**Role:** Evaluates heavy geometric computations, pathfinding functions, and combat utility calculations from the main autonomous loop to keep the core state engine modular and maintainable.
 
 <br>
 
+
+
+<br>
 
 ### Section 4 – **Spatial Queries & Raycasting**
 **File:** [ReplicatedStorage/FiresystemSpatialQueries.luau](ReplicatedStorage/FiresystemSpatialQueries.luau) (~121 LOC - Module)
-**Role:**
+
+**Role:** Shared geometric query engine used by both the server and client for ballistic calculations, collision detection, and spatial awareness.
 
 <br>
 
+
+
+<br>
 
 ### Section 5 – **Client NPC Reconstruction**
 **File:** [StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau](StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau) (~694 LOC - Local Script)
-**Role:**
+
+**Role:** Reconstructs and interpolates server-simulated NPC data on each of the clients (player's local device) workspace from incoming binary packages.
 
 <br>
 
+
+
+<br>
 
 ### Section 6 – **NPC Configuration Database**
 **File:** [ReplicatedStorage/FireSystemNPC_DB.luau](ReplicatedStorage/FireSystemNPC_DB.luau) (~74 LOC - Module)
-**Role:**
+
+**Role:** Centralized, data-driven registry table that defines weapon loadouts, NPC health tracking, and behavior parameters.
 
 <br>
 
+
+
+<br>
 
 ### Section 7 – **Projectile Visuals & Ballistics Client**
 **File:** [StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau](StarterGui/FireSystemVisualClient/FireSystemVisualClient.luau) (~1164 LOC - Local Script)
-**Role:**
+
+**Role:** Renders responsive first-person/third-person weapon mechanics, projectile tracers, unique projectile behaviors/visuals, and impact visual effects locally using an object pooling module to reuse rendered items effectively.
+
 
 <br>
 
+
+
+<br>
 
 ### Section 8 – **Object Pooling System**
 **File:** [StarterGui/FireSystemVisualClient/Pool.luau](StarterGui/FireSystemVisualClient/Pool.luau) (~62 LOC - Module)
-**Role:**
+
+**Role:** Recycles high-frequency projectile tracers, unique projectile models, and visual effects instead of repeatedly initiating and destroying instances which risks memory leaks.
 
 <br>
 
+
+
+<br>
 
 ### Section 9 – **Server Weapon & Hit Validation**
 **File:** [ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau](ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau) (~454 LOC - Server Script)
-**Role:**
+
+**Role:** Acts as the authoritative security gatekeeper for all player weapon usage, reloading, and hit detection through spatial/server validation.
 
 <br>
 
+
+
+<br>
 
 
 >[!IMPORTANT]
