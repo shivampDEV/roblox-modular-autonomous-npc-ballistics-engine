@@ -134,7 +134,23 @@ style Server_W fill:#C86464;
 >* **Shared/Replicated Container ('ReplicatedStorage'):** A synchronized directory accessible by both the server and client which houses shared modules, configuration settings/tables, and "RemoteEvents" (Networked RPC-Remote-Procedure-Call channels).
 
 ## Sections
-### Section 1
+### Section 1 – **Autonomous NPC Core & State Engine**
+
+### Section 2 – **Binary Buffer Serialization**
+
+### Section 3 – **NPC Combat & Pathfinding Helper**
+
+### Section 4 – **Spatial Queries & Raycasting**
+
+### Section 5 – **Client NPC Reconstruction**
+
+### Section 6 – **NPC Configuration Database**
+
+### Section 7 – **Projectile Visuals & Ballistics Client**
+
+### Section 8 – **Object Pooling System**
+
+### Section 9 – **Server Weapon & Hit Validation**
 
 
 >[!IMPORTANT]
