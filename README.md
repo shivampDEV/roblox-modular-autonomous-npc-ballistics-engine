@@ -130,10 +130,10 @@ Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ save
 > [!NOTE]
 > ## Roblox Client-Server Execution Model (Quick Overview/Reference)
 
-* **Server Scripts ('ServerScriptService'):** Authoritative backend processes running exclusively on Roblox servers. Clients are not able to read or modify this source code, making it the trusted security layer for autonomous NPC simulation, physics verification, and data processing.
-* **Local / Client Scripts ('StarterPlayerScripts' / 'StarterGui'):** Frontend processes that runs locally on each player's own device. Its responsible for real-time input handling, client-side NPC replication & interpolation, and rendering high-frequency projectile visuals at 60 or more FPS (Frames Per Second).
-* **ModuleScripts ('Module'):** Reusable, stateless or object-oriented libraries that are loaded via 'require()'. These modules executes functions in whatever environment that are called in (server or client), allowing shared replicated databases, shared math calculations, spatial queries, and serialization logic without code being duplicated.
-* **Shared/Replicated Container ('ReplicatedStorage'): ** A synchronized directory accessible by both the server and client which houses shared modules, configuration settings/tables, and "RemoteEvents" (Networked RPC-Remote-Procedure-Call channels).
+>* **Server Scripts ('ServerScriptService'):** Authoritative backend processes running exclusively on Roblox servers. Clients are not able to read or modify this source code, making it the trusted security layer for autonomous NPC simulation, physics verification, and data processing.
+>* **Local / Client Scripts ('StarterPlayerScripts' / 'StarterGui'):** Frontend processes that runs locally on each player's own device. Its responsible for real-time input handling, client-side NPC replication & interpolation, and rendering high-frequency projectile visuals at 60 or more FPS (Frames Per Second).
+>* **ModuleScripts ('Module'):** Reusable, stateless or object-oriented libraries that are loaded via 'require()'. These modules executes functions in whatever environment that are called in (server or client), allowing shared replicated databases, shared math calculations, spatial queries, and serialization logic without code being duplicated.
+>* **Shared/Replicated Container ('ReplicatedStorage'): ** A synchronized directory accessible by both the server and client which houses shared modules, configuration settings/tables, and "RemoteEvents" (Networked RPC-Remote-Procedure-Call channels).
 
 ## Sections
 
