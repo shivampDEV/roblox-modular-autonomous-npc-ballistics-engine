@@ -3,7 +3,7 @@
 
 **[Back to README](/README.md)**
 
-## View version history by month:
+## View Version History By Month:
 **[December 2026](December%202026)**
 
 **[November 2026](November%202026)**
