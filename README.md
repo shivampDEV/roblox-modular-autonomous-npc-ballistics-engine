@@ -144,7 +144,7 @@ style Server_W fill:#C86464;
 
 **Structure/In-Depth-Analysis:**
 
-The "FireSystem" engine processes requests made by the [GameHandler]()
+The "FireSystem" engine first processes requests made by the [GameHandler](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/8019c0fbbf9c4a04d5b8061ae62d6f11772d0702/ServerScriptService/GameHandler/GameHandler.luau#L222-L225).
 
 
 <br>
