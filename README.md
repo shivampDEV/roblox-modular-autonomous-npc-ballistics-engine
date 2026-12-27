@@ -200,7 +200,7 @@ The hit detection combines projectile calculations to mimic a ["simulated-projec
 
 These functions are shared by the server and client. The server uses the functions for its own mathematical "simulated world", and the client uses the function to replicate those mathematical calculations to render the visuals itself without putting any additional server-load.
 
-The client also uses [spatial culling](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/08228a7c152871eecd01112ef8d0abd0ed39ff9c/ReplicatedStorage/FiresystemSpatialQueries.luau#L7-L25) provided by the module in order to reduce network latency and response from the client.
+The client also uses [spatial culling](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/08228a7c152871eecd01112ef8d0abd0ed39ff9c/ReplicatedStorage/FiresystemSpatialQueries.luau#L7-L25) provided by the module in order to reduce network latency and response from the client by checking if the player is near a "simulated" projectile and if the player is not, it will not visually render the projectile.
 
 <br>
 
