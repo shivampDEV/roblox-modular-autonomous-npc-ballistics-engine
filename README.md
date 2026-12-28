@@ -11,7 +11,7 @@ Copyright (c) 2026 Shivam Patel. All Rights Reserved.
 
 **Optimization**: Reduced >1000ms networking spikes to a network ping of around ~25-40ms.
 
-**Optimization**: Reduced memory leaks, and memory usage averages ~1200 MB (Megabytes).
+**Optimization**: Reduced memory leaks. Memory usage now averages ~1200 MB (Megabytes).
 
 **Optimization**: Improved NPC simulation and networking bandwidth allowing for 200+ autonomous agents to be active at once. (Numbers may vary a little based on network quality & server location)
 >[!NOTE]
