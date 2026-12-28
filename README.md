@@ -211,6 +211,8 @@ The client also uses [spatial culling](https://github.com/shivampatel-dev0001/ro
 
 <br>
 
+**Structure/In-Depth-Analysis:**
+
 The client first [receives the networked package](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/d18068952963795a71e70b36c51899699287c94e/StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau#L479) from the server. It then checks the updated binary active string from the [server](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/d18068952963795a71e70b36c51899699287c94e/ServerScriptService/Firesystem_AI_Origin/Firesystem_AI_Origin.luau#L3802), which is received as a [separate package](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/d18068952963795a71e70b36c51899699287c94e/StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau#L169-L173). This package mainly tells the client, once unpacked, what NPCs are currently [active](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/d18068952963795a71e70b36c51899699287c94e/StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau#L505) and which aren't based on the position of the binary string and if [its 1 (Active) or 0 (In-active)](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/d18068952963795a71e70b36c51899699287c94e/StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau#L470-L473). This binary string is [awaited for by the client](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/d18068952963795a71e70b36c51899699287c94e/StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau#L498) as well in order to determine what NPCs are active and inactive to accurately update the client visuals, as in-active NPCs are culled (removed) from the given data which may cause overlap if an inactive NPC accidentally gets updated instead of an active NPC due to delay in health checking or data overlap.
 
 After all the NPCs are determined and indexed by level of activity, [the client can start parsing and updating/rendering the visuals for the client](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/d18068952963795a71e70b36c51899699287c94e/StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau#L544-L811).
@@ -227,6 +229,8 @@ The client also has a fail-safe where the client simulated world falls behind of
 
 <br>
 
+**Structure/In-Depth-Analysis:**
+
 The NPC Configuration Database is a shared modular database between the server and the client. Its main usage is for allowing more data to be shared from the server to the client without compromising memory leaks, network latency, and optimization. While other packages like orientation, position, and NPC activity is packed into raw bytes of data to be sent in real-time, this database is a storage for settings [like health, NPC behavior, and loadout assembly](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/b8a27aa2f810246aade0cc603d2adcc8fbd981d9/ReplicatedStorage/FireSystemNPC_DB.luau#L9-L19). These are things that should not be sent every server tick as they are not updated or changed as often to not being changes at all sometimes, hence is why it is shared in a server-client database while the other packages are sent at every server tick because of constant updates that cannot be captured by the database instantly causing calculations, numbers, and simulations to lag-behind the server's.
 
 <br>
@@ -238,6 +242,8 @@ The NPC Configuration Database is a shared modular database between the server a
 
 
 <br>
+
+**Structure/In-Depth-Analysis:**
 
 The Projectile Visuals & Ballistics Client handles all simulated projectile visuals on the client. This client engine allows for not only rendering on the client itself but removes the need for the server to render projectiles itself allowing for better performance for the server to handle autonomous NPC behaviors much efficiently by taking of server-load.
 
@@ -258,6 +264,8 @@ In addition to visual rendering, one of the other problems was memory overload/l
 
 <br>
 
+**Structure/In-Depth-Analysis:**
+
 The Object Pooling System is a database-like client module that stores and reuses visual effects instead of creating and destroying instances constantly each second causing memory leaks/overload due to Roblox's delayed garbage collection cycle. The system consists of a request and release cycle where used visuals are released by the client back into the "pool" or "database" which can be requested again using pool:Get(type). In the case where the database does not have any available instances to be used on request, it will create another instance/visual which is added to the "pool".
 
 One of the main tradeoffs of using an object pooling system is memory usage as you are not *clearing* the memory of the instances, rather you are keeping them stored but rendering and un-rendering (culling) them on use. However, paired with spatial culling (where the client only renders visual effects that are near it only) it can reduce the number of instances needed to be stored and created. Currently, based on metrics, memory use averages ~1100-1300 MB (Megabytes) for the client, which is in range (of 800-2000 Megabytes) for the amount of memory a typically Roblox game uses based on size and scale of the game.
@@ -270,6 +278,8 @@ One of the main tradeoffs of using an object pooling system is memory usage as y
 **Role:** Acts as the authoritative security gatekeeper for all player weapon usage, reloading, and hit detection through spatial/server validation.
 
 <br>
+
+**Structure/In-Depth-Analysis:**
 
 The Server Weapon & Hit Validation first [receives](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/91aa88322e6355a8b9abcc7021bb862adb669505/ServerScriptService/Weapon_Receiver/Weapon_Receiver.luau#L469-L471) a networked package from the client player that fired a weapon. It then parses it through a function which [checks ammo, mags, and reloading status validating](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/91aa88322e6355a8b9abcc7021bb862adb669505/ServerScriptService/Weapon_Receiver/Weapon_Receiver.luau#L364-L409) those parameters before [simulating a projectile hit-detection](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/91aa88322e6355a8b9abcc7021bb862adb669505/ServerScriptService/Weapon_Receiver/Weapon_Receiver.luau#L463). Once the parameters are passed, the server simulates its own hit-detection and [sends all the other client networked packages](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/91aa88322e6355a8b9abcc7021bb862adb669505/ServerScriptService/Weapon_Receiver/Weapon_Receiver.luau#L462) consisting of projectile velocity, direction, and position which is rendered visually on the client asynchronously with the server simulation. The server simulations uses a series of [callbacks and constantly updating functions](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/91aa88322e6355a8b9abcc7021bb862adb669505/ServerScriptService/Weapon_Receiver/Weapon_Receiver.luau#L283-L349) to keep track of the projectile. Once the server hits or detects the ray to hit something, it will check if it hit an autonomous NPC and reduce its health.
 
