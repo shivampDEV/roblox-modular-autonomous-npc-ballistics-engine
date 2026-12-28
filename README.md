@@ -194,7 +194,7 @@ The NPC Combat & Pathfinding Helper module is designed to make the autonomous-np
 
 **Structure/In-Depth-Analysis:**
 
-The Spatial Queries & Raycasting module is used for hit detection, spatial culling, and projectile calculations.
+The Spatial Queries & Raycasting module is used for hit detection, spatial culling, and projectile calculations, this module handles heavy calculations while providing accurate hit/projectile simulations with spatial culling to cut back on network latency.
 
 The hit detection combines projectile calculations to mimic a ["simulated-projectile"](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/08228a7c152871eecd01112ef8d0abd0ed39ff9c/ReplicatedStorage/FiresystemSpatialQueries.luau#L57-L91), the module also features [block-casting](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/08228a7c152871eecd01112ef8d0abd0ed39ff9c/ReplicatedStorage/FiresystemSpatialQueries.luau#L92-L136) where instead of a straight line detection, it checks an entire area carved out around the line (like a block).
 
