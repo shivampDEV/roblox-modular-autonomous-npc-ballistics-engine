@@ -227,7 +227,7 @@ The client also has a fail-safe where the client simulated world falls behind of
 
 <br>
 
-
+The NPC Configuration Database is a shared modular database between the server and the client. Its main usage is for allowing more data to be shared from the server to the client without compromising memory leaks, network latency, and optimization. While other packages like orientation, position, and NPC activity is packed into raw bytes of data to be sent in real-time, this database is a storage for settings [like health, NPC behavior, and loadout assembly](https://github.com/shivampatel-dev0001/roblox-modular-autonomous-npc-ballistics-engine/blob/b8a27aa2f810246aade0cc603d2adcc8fbd981d9/ReplicatedStorage/FireSystemNPC_DB.luau#L9-L19). These are things that should not be sent every server tick as they are not updated or changed as often to not being changes at all sometimes, hence is why it is shared in a server-client database while the other packages are sent at every server tick because of constant updates that cannot be captured by the database instantly causing calculations, numbers, and simulations to lag-behind the server's.
 
 <br>
 
