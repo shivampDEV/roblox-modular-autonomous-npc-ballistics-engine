@@ -11,7 +11,7 @@ Copyright (c) 2026 Shivam Patel. All Rights Reserved.
 
 **Optimization**: Reduced >1000ms networking spikes to a network ping of around ~25-40ms.
 
-**Optimization**: Reduced memory leaks. Memory usage now averages ~1100-1200 MB (Megabytes).
+**Optimization**: Reduced memory leaks. Memory usage now averages ~1100-1300 MB (Megabytes) - Depending on device. *This number is based on mobile & computer stress testing
 
 **Optimization**: Improved NPC simulation and networking bandwidth allowing for 200+ autonomous agents to be active at once. (Numbers may vary a little based on network quality & server location)
 >[!NOTE]
@@ -260,7 +260,7 @@ In addition to visual rendering, one of the other problems was memory overload/l
 
 The Object Pooling System is a database-like client module that stores and reuses visual effects instead of creating and destroying instances constantly each second causing memory leaks/overload due to Roblox's delayed garbage collection cycle. The system consists of a request and release cycle where used visuals are released by the client back into the "pool" or "database" which can be requested again using pool:Get(type). In the case where the database does not have any available instances to be used on request, it will create another instance/visual which is added to the "pool".
 
-One of the main tradeoffs of using an object pooling system is memory usage as you are not *clearing* the memory of the instances, rather you are keeping them stored but rendering and un-rendering (culling) them on use. However, paired with spatial culling (where the client only renders visual effects that are near it only) it can reduce the number of instances needed to be stored and created. Currently, based on metrics, memory use averages ~1100-1200 MB (Megabytes) for the client, which is actually 
+One of the main tradeoffs of using an object pooling system is memory usage as you are not *clearing* the memory of the instances, rather you are keeping them stored but rendering and un-rendering (culling) them on use. However, paired with spatial culling (where the client only renders visual effects that are near it only) it can reduce the number of instances needed to be stored and created. Currently, based on metrics, memory use averages ~1100-1300 MB (Megabytes) for the client, which is in range (of 800-2000 Megabytes) for the amount of memory a typically Roblox game uses based on size and scale of the game.
 
 <br>
 
