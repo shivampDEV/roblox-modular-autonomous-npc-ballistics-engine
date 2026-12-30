@@ -121,7 +121,7 @@ style Server_W fill:#C86464;
 * Section 8 – **Object Pooling System** - [StarterGui/FireSystemVisualClient/Pool.luau](StarterGui/FireSystemVisualClient/Pool.luau) (~62 LOC - Module)
 
 
-* Section 9 – **Server Weapon & Hit Validation** - [ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau](ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau) (~454 LOC - Server Script)
+* Section 9 – **Server Weapon & Hit Validation** - [ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau](ServerScriptService/Weapon_Reciever/Weapon_Receiver.luau) (~454 LOC - Server Script)
 
 
 
@@ -281,7 +281,7 @@ One of the main tradeoffs of using an object pooling system is memory usage as y
 <br>
 
 ### Section 9 – **Server Weapon & Hit Validation**
-**File:** [ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau](ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau) (~454 LOC - Server Script)
+**File:** [ServerScriptService/Weapon_Reciever/Weapon_Reciever.luau](ServerScriptService/Weapon_Reciever/Weapon_Receiver.luau) (~454 LOC - Server Script)
 
 **Role:** Acts as the authoritative security gatekeeper for all player weapon usage, reloading, and hit detection through spatial/server validation.
 
