@@ -1,6 +1,6 @@
 ##  Version History
 
-**[View file metrics]**[/Version_History/Hierarchy_Overview.md]
+**[View file metrics](/Version_History/Hierarchy_Overview.md)**
 
 **[Back to README](/README.md)**
 
