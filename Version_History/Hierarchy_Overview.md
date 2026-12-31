@@ -1,10 +1,10 @@
-## Files Overview
+# Files Overview
 
 LOC -- Lines of Code
 
 *[Back to README](/README.md)*
 
-### ReplicatedFirst
+## ReplicatedFirst
 
 [Loading_Screen.luau](/ReplicatedFirst/Loading_Screen.luau) (109 LOC)
 
