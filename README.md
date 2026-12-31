@@ -305,5 +305,5 @@ One of the main problems pertaining to this server-hit-validation functionality 
 
 <br>
 
->*ALL ADDITIONAL SUPPORTING SERVER, CLIENT, DATASTORE, AND ANIMATION SCRIPTS FOR STRIKE ZERO ARE INCLUDED [HERE](Version_History/Hierarchy_Overview.md) IN ALPHABETICAL ORDER.*
+>*ALL ADDITIONAL SUPPORTING SERVER, CLIENT, DATASTORE, AND ANIMATION SCRIPTS FOR STRIKE ZERO ARE INCLUDED [HERE](Version_History/Hierarchy_Overview.md) IN ORDER.*
 
