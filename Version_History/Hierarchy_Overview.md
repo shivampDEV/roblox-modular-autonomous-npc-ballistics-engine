@@ -1,6 +1,8 @@
-## Hierarchy Overview
+## Files Overview
 
-LOC -- Line of Code
+LOC -- Lines of Code
+
+*[Back to README](/README.md)*
 
 ### ReplicatedFirst
 
@@ -104,84 +106,83 @@ LOC -- Line of Code
 
 [Crosshair_Client.luau](/StarterGui/UI%20Scripts/Crosshair_Client.luau) (55 LOC)
 
-[Currency_Handler.luau](StarterGui/UI%20Scripts/Currency_Handler.luau) (24 LOC)
+[Currency_Handler.luau](/StarterGui/UI%20Scripts/Currency_Handler.luau) (24 LOC)
 
-[Damage.luau](StarterGui/UI%20Scripts/Damage.luau) (8 LOC)
+[Damage.luau](/StarterGui/UI%20Scripts/Damage.luau) (8 LOC)
 
-[DeathGUIHandler.luau](StarterGui/UI%20Scripts/DeathGUIHandler.luau) (8 LOC)
+[DeathGUIHandler.luau](/StarterGui/UI%20Scripts/DeathGUIHandler.luau) (8 LOC)
 
-[DeviceController.luau](StarterGui/UI%20Scripts/DeviceController.luau) (4 LOC)
+[DeviceController.luau](/StarterGui/UI%20Scripts/DeviceController.luau) (4 LOC)
 
-[Effect.luau](StarterGui/UI%20Scripts/Effect.luau) (9 LOC)
+[Effect.luau](/StarterGui/UI%20Scripts/Effect.luau) (9 LOC)
 
-[FireSystem_Client_Camera_Lock.luau](StarterGui/UI%20Scripts/FireSystem_Client_Camera_Lock.luau) (88 LOC)
+[FireSystem_Client_Camera_Lock.luau](/StarterGui/UI%20Scripts/FireSystem_Client_Camera_Lock.luau) (88 LOC)
 
-[GetCameraHandler.luau](StarterGui/UI%20Scripts/GetCameraHandler.luau) (38 LOC)
+[GetCameraHandler.luau](/StarterGui/UI%20Scripts/GetCameraHandler.luau) (38 LOC)
 
-[Health_Bar_LocalScript.luau](StarterGui/UI%20Scripts/Health_Bar_LocalScript.luau) (30 LOC)
+[Health_Bar_LocalScript.luau](/StarterGui/UI%20Scripts/Health_Bar_LocalScript.luau) (30 LOC)
 
-[Hover.luau](StarterGui/UI%20Scripts/Hover.luau) (19 LOC)
+[Hover.luau](/StarterGui/UI%20Scripts/Hover.luau) (19 LOC)
 
-[IndicatorHandlerScript.luau](StarterGui/UI%20Scripts/IndicatorHandlerScript.luau) (78 LOC)
+[IndicatorHandlerScript.luau](/StarterGui/UI%20Scripts/IndicatorHandlerScript.luau) (78 LOC)
 
-[LoadingScript.luau](StarterGui/UI%20Scripts/LoadingScript.luau) (25 LOC)
+[LoadingScript.luau](/StarterGui/UI%20Scripts/LoadingScript.luau) (25 LOC)
 
-[MobileButtonScript.luau](StarterGui/UI%20Scripts/MobileButtonScript.luau) (116 LOC)
+[MobileButtonScript.luau](/StarterGui/UI%20Scripts/MobileButtonScript.luau) (116 LOC)
 
-[MouseEffect.luau](StarterGui/UI%20Scripts/MouseEffect.luau) (19 LOC)
+[MouseEffect.luau](/StarterGui/UI%20Scripts/MouseEffect.luau) (19 LOC)
 
-[RigidContraint.luau](StarterGui/UI%20Scripts/RigidConstraint.luau) (11 LOC)
+[RigidContraint.luau](/StarterGui/UI%20Scripts/RigidConstraint.luau) (11 LOC)
 
-[TextLabelHoverLocalScript.luau](StarterGui/UI%20Scripts/TextLabelHoverLocalScript.luau) (8 LOC)
+[TextLabelHoverLocalScript.luau](/StarterGui/UI%20Scripts/TextLabelHoverLocalScript.luau) (8 LOC)
 
-[ToggleScript.luau](StarterGui/UI%20Scripts/ToggleScript.luau) (36 LOC)
+[ToggleScript.luau](/StarterGui/UI%20Scripts/ToggleScript.luau) (36 LOC)
 
-[UI_Color_Change.luau](StarterGui/UI%20Scripts/UI_Color_Change.luau) (9 LOC)
+[UI_Color_Change.luau](/StarterGui/UI%20Scripts/UI_Color_Change.luau) (9 LOC)
 
-[_.luau](StarterGui/UI%20Scripts/__.luau) (15 LOC)
+[_.luau](/StarterGui/UI%20Scripts/__.luau) (15 LOC)
 
-[Aim_Script.luau](StarterGui/Aim_Script.luau) (241 LOC)
+[Aim_Script.luau](/StarterGui/Aim_Script.luau) (241 LOC)
 
-[Camera_Settings.luau](StarterGui/Camera_Settings.luau) (35 LOC)
+[Camera_Settings.luau](/StarterGui/Camera_Settings.luau) (35 LOC)
 
-[MainInfoProccessor_Script.luau](StarterGui/MainInfoProccessor_Script.luau) (68 LOC)
+[MainInfoProccessor_Script.luau](/StarterGui/MainInfoProccessor_Script.luau) (68 LOC)
 
-[NotificationLocalService.luau](StarterGui/NotificationLocalService.luau) (19 LOC)
+[NotificationLocalService.luau](/StarterGui/NotificationLocalService.luau) (19 LOC)
 
-[Reload_Script.luau](StarterGui/Reload_Script.luau) (80 LOC)
+[Reload_Script.luau](/StarterGui/Reload_Script.luau) (80 LOC)
 
 ### StartPlayer
 
 
 ##### StarterCharacterScripts
 
-[AttachmentScript.luau](StarterPlayer/StarterCharacterScripts/AttachmentScript.luau) (5 LOC)
+[AttachmentScript.luau](/StarterPlayer/StarterCharacterScripts/AttachmentScript.luau) (5 LOC)
 
-[CameraEffect.luau](StarterPlayer/StarterCharacterScripts/CameraEffect.luau) (144 LOC)
+[CameraEffect.luau](/StarterPlayer/StarterCharacterScripts/CameraEffect.luau) (144 LOC)
 
-[CameraToPlayer_LocalScript.luau](StarterPlayer/StarterCharacterScripts/CameraToPlayer_LocalScript.luau) (96 LOC)
+[CameraToPlayer_LocalScript.luau](/StarterPlayer/StarterCharacterScripts/CameraToPlayer_LocalScript.luau) (96 LOC)
 
-[FireSystem_LocalScript.luau](StarterPlayer/StarterCharacterScripts/FireSystem_LocalScript.luau) (14 LOC)
+[FireSystem_LocalScript.luau](/StarterPlayer/StarterCharacterScripts/FireSystem_LocalScript.luau) (14 LOC)
 
-[FootStepHandler.luau](StarterPlayer/StarterCharacterScripts/FootStepHandler.luau) (38 LOC)
+[FootStepHandler.luau](/StarterPlayer/StarterCharacterScripts/FootStepHandler.luau) (38 LOC)
 
-[Health.luau](StarterPlayer/StarterCharacterScripts/Health.luau) (21 LOC)
+[Health.luau](/StarterPlayer/StarterCharacterScripts/Health.luau) (21 LOC)
 
 ##### StartPlayerScripts
 
-[AudioScript.luau](StarterPlayer/StarterPlayerScripts/AudioScript.luau) (19 LOC)
+[AudioScript.luau](/StarterPlayer/StarterPlayerScripts/AudioScript.luau) (19 LOC)
 
-[ClockScript.luau](StarterPlayer/StarterPlayerScripts/ClockScript.luau) (37 LOC)
+[ClockScript.luau](/StarterPlayer/StarterPlayerScripts/ClockScript.luau) (37 LOC)
 
-[FireSystem_NPC_Client_Handler.luau](StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau) (694 LOC)
+[FireSystem_NPC_Client_Handler.luau](/StarterPlayer/StarterPlayerScripts/FireSystem_NPC_Client_Handler.luau) (694 LOC)
 
-[FogHandler.luau](StarterPlayer/StarterPlayerScripts/FogHandler.luau) (34 LOC)
+[FogHandler.luau](/StarterPlayer/StarterPlayerScripts/FogHandler.luau) (34 LOC)
 
-[FreeCam.luau](StarterPlayer/StarterPlayerScripts/FreeCam.luau) (144 LOC)
+[FreeCam.luau](/StarterPlayer/StarterPlayerScripts/FreeCam.luau) (144 LOC)
 
-[PollHandler.luau](StarterPlayer/StarterPlayerScripts/PollHandler.luau) (48 LOC)
+[PollHandler.luau](/StarterPlayer/StarterPlayerScripts/PollHandler.luau) (48 LOC)
 
-[System_Messages_Handler.luau](StarterPlayer/StarterPlayerScripts/System_Messages_Handler.luau) (20 LOC)
+[System_Messages_Handler.luau](/StarterPlayer/StarterPlayerScripts/System_Messages_Handler.luau) (20 LOC)
 
 
-**[Back to README](/README.md)**
