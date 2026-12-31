@@ -1,6 +1,15 @@
 # Files Overview
 
-LOC -- Lines of Code
+**LOC -- Lines of Code**
+
+**Key Metrics**:
+
+* 74 total files in use
+  
+* 12,397 lines of code currently in use
+  
+*Excludes in progress files.*
+
 
 *[Back to README](/README.md)*
 
