@@ -80,7 +80,7 @@ LOC -- Lines of Code
 
 [Matrix_Animation_Script.luau](/ServerStorage/OldReworkedScripts/Matrix_Animation_Script.luau) (217 LOC)
 
-### StartGui
+### StarterGui
 
 [Animation_Module.luau](/StarterGui/Cutscene_Local_Script/Animation_Module.luau) (10 LOC)
 
@@ -152,7 +152,7 @@ LOC -- Lines of Code
 
 [Reload_Script.luau](/StarterGui/Reload_Script.luau) (80 LOC)
 
-### StartPlayer
+### StarterPlayer
 
 
 ##### StarterCharacterScripts
