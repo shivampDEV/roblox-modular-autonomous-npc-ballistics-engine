@@ -16,6 +16,11 @@ Copyright (c) 2026 Shivam Patel. All Rights Reserved.
 **Optimization**: Reduced memory leaks. Memory usage now averages ~1100-1300 MB (Megabytes) - Depending on device. *This number is based on mobile & computer stress testing
 
 **Optimization**: Improved NPC simulation and networking bandwidth allowing for ~200+ autonomous agents to be active at once. (Numbers may vary a little based on network quality & server location)
+
+**Game Link**: [Strike Zero: Developing](https://www.roblox.com/games/116787189369419/Developing)
+
+**Video Demo Link**: [YouTube - Strike Zero: Roblox Autonomous NPC & Ballistic Engine Showcase](https://youtu.be/bgDYcc3AIdw)
+
 >[!NOTE]
 >**Important Notice**: Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ saved versions** before exporting the '.luau' codebase to GitHub for review.
 >**[View version history](Version_History/Version_History.md)** for more context.
