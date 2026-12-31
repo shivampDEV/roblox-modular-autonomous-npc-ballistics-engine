@@ -4,7 +4,7 @@ LOC -- Line of Code
 
 ### ReplicatedFirst
 
-[Loading_Screen.luau](ReplicatedFirst/Loading_Screen.luau) (109 LOC)
+[Loading_Screen.luau](/ReplicatedFirst/Loading_Screen.luau) (109 LOC)
 
 ## ReplicatedStorage
 
