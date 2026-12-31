@@ -6,7 +6,7 @@
 
 * 74 total files in use
   
-* 12,397 lines of code currently in use
+* 12,449 lines of code currently in use
   
 *Excludes in progress files.*
 
