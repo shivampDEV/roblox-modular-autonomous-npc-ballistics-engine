@@ -9,6 +9,8 @@ Copyright (c) 2026 Shivam Patel. All Rights Reserved.
 
 **Total Lines of Code In Use (LOC)**: ~12,397
 
+**Total Files In Use: 74**
+
 **Optimization**: Reduced >1000ms networking spikes to a network ping of around ~25-40ms.
 
 **Optimization**: Reduced memory leaks. Memory usage now averages ~1100-1300 MB (Megabytes) - Depending on device. *This number is based on mobile & computer stress testing
