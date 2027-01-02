@@ -5,7 +5,7 @@
 **[Back to README](/README.md)**
 
 >[!Important]
-> **Link to version history by month listed below**
+> **Link to version history by month listed [below](https://github.com/shivampDEV/roblox-modular-autonomous-npc-ballistics-engine/blob/main/Version_History/Version_History.md#view-version-history-by-month)**
 
 ### Quick Overview By Month:
 
