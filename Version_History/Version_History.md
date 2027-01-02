@@ -10,7 +10,7 @@
 ### Quick Overview By Month:
 
 * *December 2025*: Started initial development and framework designs.
-* 
+  
 * *January-February 2026*: Created interactive UI interface, started developments of models, and constructed standard networking RPC channels.
 * *March-June 2026*: Developed the first autonomous NPC Engine, created supporting modules, and developed a data-saving structure. Developed a weapon/combat system for player interactions.
 * *July-August 2026*: Scrapped the first autonomous NPC Engine and created a second version that incorporates modular behavior trees, calculations, and sectionalized visuals/animations.
