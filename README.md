@@ -5,6 +5,12 @@
 Copyright (c) 2026 Shivam Patel. All Rights Reserved.
 
 **Project Status:** Core engine, custom binary serialization, 3D ballistics, and multi-rig framework completed; content/map is still in progress.
+
+>[!NOTE]
+>**Important Notice**: Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ saved versions** before exporting the '.luau' codebase to GitHub for review.
+>**[View version history](Version_History/Version_History.md)** for more context.
+
+
 ## Project Metrics
 
 **Total Lines of Code In Use (LOC)**: ~12,397
@@ -20,10 +26,6 @@ Copyright (c) 2026 Shivam Patel. All Rights Reserved.
 **Game Link**: [Strike Zero: Developing](https://www.roblox.com/games/116787189369419/Developing)
 
 **Video Demo Link**: [YouTube - Strike Zero: Roblox Autonomous NPC & Ballistic Engine Showcase](https://youtu.be/bgDYcc3AIdw)
-
->[!NOTE]
->**Important Notice**: Strike Zero was engineered iteratively inside Roblox Studio across **4,000+ saved versions** before exporting the '.luau' codebase to GitHub for review.
->**[View version history](Version_History/Version_History.md)** for more context.
 
 >[!IMPORTANT]
 >## Architecture Overview
